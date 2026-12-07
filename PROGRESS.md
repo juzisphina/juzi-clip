@@ -18,3 +18,6 @@ Push a new `v*` tag. Push as juzisphina: `GH_TOKEN=$(gh auth token --user juzisp
 - v1.0.2 (2026-11-27): 🌼 next to the name replaced by an original little orange-tabby kitten (docs/assets/kitty.svg, inlined in the app) at the user's request.
 - v1.0.3 (2026-11-27): proxies, theme and language now survive closing the app. pywebview's default private mode wiped the window's localStorage on every exit; now webview.start(private_mode=False, storage_path=%APPDATA%/JuziClip). Same fix in ClipSaver 0.7.3.
 - v1.1.1 (2026-12-07; v1.1.0 build failed: window test post DgMngcbEwyA was deleted -> test now uses natgeo + CLIPSAVER_TEST_READER to force the hidden reader): images (X original size, Threads full size) and GIFs (choose MP4 or real .gif, converted in the window by clipsaver/gif.js) - same engine change as ClipSaver 0.8.0.
+
+## 手機版 (2026-12-07)
+- docs/m/ = phone page (juzisphina.github.io/juzi-clip/m/), built by tools/build_m.py from ClipSaver's docs/m (light orange, 繁體 + 简体). Uses the shared Cloudflare relay (clip-saver/relay). Rebuild after the ClipSaver page changes.
